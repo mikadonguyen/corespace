@@ -4,7 +4,7 @@ The `07_Build` directory may contain large, reproducible outputs. Track their ag
 
 ## At the Start of Work and Before a Build
 
-1. Read `00004_MANIFEST.md` and the relevant build documentation.
+1. Read `.Project/00002_MANIFEST.md` and the relevant build documentation.
 2. At the start of work, inspect `07_Build` for obsolete outputs and record cleanup work in the active Plan when needed.
 3. Before building, check available disk space and inspect the existing build outputs.
 4. Identify the most recent build and any outputs referenced by active work or releases.

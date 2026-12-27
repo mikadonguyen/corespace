@@ -46,7 +46,7 @@ Before ending a turn:
 2. Record complete evidence for completed tasks and incomplete evidence for blocked or uncertain tasks.
 3. When a planned task was executed or reviewed, create its Audit, decide whether to update the Wiki, and write its Report. For a resolved urgent one-off, follow the Note + Log exception.
 4. Create a new Log for this turn after other artifacts exist, linking to those artifacts; never edit an earlier Log.
-5. Update `00003_STATUS.md` when status, blockers, latest artifacts, or next action changed.
+5. Update `.Project/00001_STATUS.md` when status, blockers, latest artifacts, or next action changed.
 6. Ensure the Audit, Report, and Log for each task loop link bidirectionally across the Plan, Spec, and relevant Notes.
 
 The latest diary entries are the recovery mechanism for model handoff. An agent must read recent entries before deciding what to do next.

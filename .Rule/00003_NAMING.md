@@ -17,7 +17,7 @@
 - Logs use `NNNNN_YYYY-MM-DD_<topic>.md`.
 - The project overview is named `README.md` at the workspace root.
 - All directory README entrypoints use `00000_README.md`.
-- Directory names use only digits, ASCII letters, and `_`, except the required special directories `.Rule`, `.Agent`, and `.Skill`.
+- Directory names use only digits, ASCII letters, and `_`, except the required special directories `.Rule`, `.Project`, `.Agent`, and `.Skill`.
 - Replace spaces in directory names with `_`.
 - File names use only digits, ASCII letters, `_`, and `-`, plus the required `.md` extension for Markdown.
 - Replace spaces in file names with `-`.

@@ -15,6 +15,7 @@ Contains model-neutral rules for workspace operations.
 - `00009_FILE_DELETION.md` defines recoverable deletion and the build-artifact exception.
 - `00010_BUILD_CLEANUP.md` defines build provenance, retention, and disk cleanup.
 - `00011_HARDWARE_STATUS.md` defines the hardware baseline and current resource snapshot.
+- `00012_WORKFLOW.md` defines the agent's startup, task, and handoff process.
 
 - Every rule file starts with a five-digit sequence prefix.
 - Rules must not depend on a specific model or harness.

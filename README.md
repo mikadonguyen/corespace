@@ -13,9 +13,9 @@ All project context is stored in readable Markdown files with numbered structure
 1. Read this file.
 2. Read [`.Rule/00001_REASONING.md`](.Rule/00001_REASONING.md).
 3. Read applicable files in [`.Rule`](.Rule/).
-4. Read [`00002_WORKFLOW.md`](00002_WORKFLOW.md).
-5. Read [`00003_STATUS.md`](00003_STATUS.md).
-6. Read [`00004_MANIFEST.md`](00004_MANIFEST.md).
+4. Read [`.Rule/00012_WORKFLOW.md`](.Rule/00012_WORKFLOW.md).
+5. Read [`.Project/00001_STATUS.md`](.Project/00001_STATUS.md).
+6. Read [`.Project/00002_MANIFEST.md`](.Project/00002_MANIFEST.md).
 7. Read recent files in [`06_Logs`](06_Logs/00000_README.md) to recover current context.
 8. Read the relevant Spec and Plan before planned implementation. For urgent work that cannot wait, follow the Note + Log exception in `03_Spec/00000_README.md`.
 
@@ -35,12 +35,13 @@ All project context is stored in readable Markdown files with numbered structure
 - [`12_Archived`](12_Archived/00000_README.md): inactive resources.
 - [`13_Trash`](13_Trash/00000_README.md): content pending deletion.
 - [`.Rule`](.Rule/00000_README.md): portable workspace rules.
+- [`.Project`](.Project/00000_README.md): project state and environment manifest.
 - [`.Agent`](.Agent/00000_README.md): agent definitions.
 - [`.Skill`](.Skill/00000_README.md): reusable skills.
 
 ## General Rules
 
-- Every regular workspace directory begins with a sequence prefix; `.Rule`, `.Agent`, and `.Skill` are fixed exceptions.
+- Every regular workspace directory begins with a sequence prefix; `.Rule`, `.Project`, `.Agent`, and `.Skill` are fixed exceptions.
 - Every Markdown file except the root `README.md` begins with a sequence prefix.
 - Every planned task has a Spec and a linked Plan; one Spec may have multiple Plans. The urgent-work exception uses linked Notes and Logs until stable.
 - Every meaningful work turn gets its own immutable, dated Markdown Log entry.

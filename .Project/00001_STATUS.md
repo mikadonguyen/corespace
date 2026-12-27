@@ -16,7 +16,7 @@ None.
 
 ## Recovery Instructions
 
-Read recent entries in [`06_Logs`](06_Logs/), then identify the active Spec and Plan before continuing.
+Read recent entries in [`06_Logs`](../06_Logs/00000_README.md), then identify the active Spec and Plan before continuing.
 
 ## Required Recovery Fields
 

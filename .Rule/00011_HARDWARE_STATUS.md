@@ -4,7 +4,7 @@ Record the hardware visible to the project so agents can judge compatibility, ca
 
 ## When to Record
 
-- When initializing a project or its execution environment, record the hardware baseline and a current resource snapshot in `00003_STATUS.md`.
+- When initializing a project or its execution environment, record the hardware baseline and a current resource snapshot in `.Project/00001_STATUS.md`.
 - At the start of work in an established project, refresh the current resource snapshot.
 - Refresh the baseline only when the underlying hardware or exposed virtual hardware changes. Preserve the previous baseline and date in a linked Log or Report.
 - Refresh resource measurements before and after resource-intensive builds, training, or data processing when the information affects the task.
@@ -40,4 +40,4 @@ Use the operating system or project environment's available inspection tools. Re
 - Do not record credentials, tokens, private keys, or secret network configuration.
 - Do not record IP or MAC addresses unless explicitly required by the project and approved for documentation.
 - Preserve dated baseline changes and link them to the corresponding Log or Report.
-- Project-specific hardware fields may be added to `00003_STATUS.md` without changing this common schema.
+- Project-specific hardware fields may be added to `.Project/00001_STATUS.md` without changing this common schema.

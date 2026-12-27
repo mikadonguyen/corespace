@@ -1,6 +1,6 @@
 # Status and Handoff Rule
 
-`00003_STATUS.md` is the short recovery snapshot. Logs remain the detailed turn history.
+`.Project/00001_STATUS.md` is the short recovery snapshot. Logs remain the detailed turn history.
 
 Logs are immutable turn records: create a new file for each meaningful turn. Update Status to point to the newest Log; never edit an earlier Log to represent a later turn. When work is temporarily handled as Note + Log without a Plan, Status must point to those artifacts and say whether follow-up Spec/Plan creation is required.
 
