@@ -1,5 +1,7 @@
 # corespace
 
+> Skill yourself, not your agent.
+
 ## Project Purpose
 
 This workspace allows any agent to continue work immediately, without dependence on a specific model or harness.
