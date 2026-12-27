@@ -10,6 +10,8 @@
 
 - Every Markdown file starts with a five-digit sequence prefix, except the root project introduction, which remains `README.md`.
 - Format: `NNNNN_<TYPE_OR_NAME>.md`.
+- Reserve `00000_README.md` for directory instructions and `00000_TEMPLATE.md` for reusable document templates.
+- Start real artifacts at `00001`; do not count README or template files as project artifacts.
 - For split files, keep the same stem and use sequence prefixes:
   `00001_PLAN_TOPIC.md`, `00002_PLAN_TOPIC.md`.
 - Specifications use `NNNNN_<spec-name>.md`.

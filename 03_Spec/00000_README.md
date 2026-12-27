@@ -6,6 +6,7 @@ Contains project requirements and the Plans that deliver them.
 
 - Every planned task must belong to a Spec. Create a Spec before creating its Plan.
 - Each Spec is a single file: `NNNNN_<spec-name>.md`.
+- Copy [`00000_TEMPLATE.md`](00000_TEMPLATE.md) to the next available Spec filename, beginning at `00001`; keep the template unchanged.
 - One Spec may have multiple Plans.
 - Store Plans in the Spec's numbered group under `03_Spec/01_Plan/NNNNN_<spec-name>/`.
 - Store each Plan in its own uniquely numbered child directory: `03_Spec/01_Plan/NNNNN_<spec-name>/NNNNN_<plan-name>/`.
